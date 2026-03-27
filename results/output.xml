@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.5 on win32)" generated="2026-03-27T11:14:07.073889" rpa="false" schemaversion="5">
+<suite id="s1" name="Parkolas Testing" source="C:\Users\SzaboBotond\Documents\GitHub\parkolas_testing">
+<suite id="s1-s1" name="Teszt" source="C:\Users\SzaboBotond\Documents\GitHub\parkolas_testing\teszt.robot">
+<test id="s1-s1-t1" name="log out and access protected pages" line="63">
+<kw name="Open Browser" owner="Selenium2Library">
+<msg time="2026-03-27T11:14:07.252189" level="INFO">Opening browser 'chrome' to base url 'https://parking-garage-app.netlify.app/'.</msg>
+<arg>https://parking-garage-app.netlify.app/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-27T11:14:07.251888" elapsed="0.981318"/>
+</kw>
+<kw name="Click Element" owner="Selenium2Library">
+<msg time="2026-03-27T11:14:08.234098" level="INFO">Clicking element 'xpath=/html/body/div/main/div/div[1]/div/a[1]'.</msg>
+<arg>xpath=/html/body/div/main/div/div[1]/div/a[1]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-27T11:14:08.233628" elapsed="0.064783"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-27T11:14:09.300151" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-27T11:14:08.298895" elapsed="1.002643"/>
+</kw>
+<kw name="Input Text" owner="Selenium2Library">
+<msg time="2026-03-27T11:14:09.305755" level="INFO">Typing text 'szabo.botond@diak.szbi-pg.hu' into text field 'xpath=//*[@id="email"]'.</msg>
+<arg>xpath=//*[@id="email"]</arg>
+<arg>szabo.botond@diak.szbi-pg.hu</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-27T11:14:09.303940" elapsed="0.082172"/>
+</kw>
+<kw name="Input Text" owner="Selenium2Library">
+<msg time="2026-03-27T11:14:09.386623" level="INFO">Typing text 'admin' into text field 'xpath=//*[@id="password"]'.</msg>
+<arg>xpath=//*[@id="password"]</arg>
+<arg>admin</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-27T11:14:09.386364" elapsed="0.036822"/>
+</kw>
+<kw name="Click Button" owner="Selenium2Library">
+<msg time="2026-03-27T11:14:09.423677" level="INFO">Clicking button 'xpath=//*[@id="login-button"]'.</msg>
+<arg>xpath=//*[@id="login-button"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-27T11:14:09.423429" elapsed="0.042203"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-27T11:14:10.466843" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-27T11:14:09.465883" elapsed="1.002096"/>
+</kw>
+<kw name="Page Should Contain Element" owner="Selenium2Library">
+<msg time="2026-03-27T11:14:10.512338" level="INFO">Current page contains element 'xpath=/html/body/div/main/div/div/div[1]'.</msg>
+<arg>xpath=/html/body/div/main/div/div/div[1]</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2026-03-27T11:14:10.470384" elapsed="0.042202"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-27T11:14:11.513887" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-27T11:14:10.513054" elapsed="1.001509"/>
+</kw>
+<kw name="Click Element" owner="Selenium2Library">
+<msg time="2026-03-27T11:14:11.515316" level="INFO">Clicking element 'xpath=/html/body/div/nav/div[2]/div/button'.</msg>
+<arg>xpath=/html/body/div/nav/div[2]/div/button</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-27T11:14:11.515056" elapsed="0.035032"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-27T11:14:12.552043" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-27T11:14:11.550706" elapsed="1.002380"/>
+</kw>
+<kw name="Page Should Contain Element" owner="Selenium2Library">
+<msg time="2026-03-27T11:14:12.566841" level="INFO">Current page contains element 'xpath=/html/body/div/main/div/div[1]'.</msg>
+<arg>xpath=/html/body/div/main/div/div[1]</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2026-03-27T11:14:12.554268" elapsed="0.012857"/>
+</kw>
+<status status="PASS" start="2026-03-27T11:14:07.249444" elapsed="5.317923"/>
+</test>
+<status status="PASS" start="2026-03-27T11:14:07.109542" elapsed="5.460623"/>
+</suite>
+<status status="PASS" start="2026-03-27T11:14:07.077073" elapsed="5.494987"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Parkolas Testing" id="s1" pass="1" fail="0" skip="0">Parkolas Testing</stat>
+<stat name="Teszt" id="s1-s1" pass="1" fail="0" skip="0">Parkolas Testing.Teszt</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
